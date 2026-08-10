@@ -9,7 +9,7 @@
 [![Built with Markdown](https://img.shields.io/badge/built%20with-Markdown-orange.svg)](https://www.markdownguide.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Amengclass/github-readme-guide/pulls)
 
-English | [中文内容导航](#-目录) | [Changelog](CHANGELOG.md)
+English | [中文](github-readme-guide-zh.md) | [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -30,6 +30,7 @@ The guide ships in **two forms**: a human-readable document and an installable A
 | File | What it is |
 |---|---|
 | `github-readme-guide-zh.md` | The full 9-chapter guide (Chinese) |
+| `github-readme-guide-en.md` | The full 9-chapter guide (English) |
 | `skill/SKILL.md` | The AI playbook — install it into Reasonix / Claude-style skill directories |
 
 ## 🚀 Quick Start
